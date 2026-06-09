@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Theme.Assistive" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <item name="colorPrimary">#6200EE</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        <item name="android:windowBackground">#F8F9FF</item>
+    </style>
+</resources>

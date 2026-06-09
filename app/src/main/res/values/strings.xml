@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Vision Assist</string>
+    <string name="start_scanner">Start Scanner</string>
+    <string name="voice_on">Voice: ON</string>
+    <string name="voice_off">Voice: OFF</string>
+    <string name="live_analysis">Live Analysis</string>
+    <string name="processing">Processing...</string>
+    <string name="repeat_info">Repeat Info</string>
+    <string name="active">Active</string>
+    <string name="profile">Profile</string>
+    <string name="back">Back</string>
+    <string name="camera_icon">Camera icon</string>
+    <string name="ai_tagline">AI-powered object recognition</string>
+</resources>
